@@ -50,7 +50,7 @@ nfc/
 
 ## 💬 Contact
 
-- **Email:** [nfriesen@pm.me](mailto:nfriesen@pm.me)
+- **Email:** [nfriesen26@icloud.com](mailto:nfriesen26@icloud.com)
 - **LinkedIn:** [nicholas-friesen-046969169](https://www.linkedin.com/in/nicholas-friesen-046969169)
 - **GitHub:** [@nickyfr33ze](https://github.com/nickyfr33ze)
 - **Twitter/X:** [@NickyFr33ze](https://x.com/NickyFr33ze)
